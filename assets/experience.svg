@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 446" width="100%" role="img" aria-labelledby="exp-title exp-desc">
+  <title id="exp-title">Sagar Gore — Experience, Training &amp; Learning Journey</title>
+  <desc id="exp-desc">Structured breakdown distinguishing internship programs (Microsoft Elevate Azure Internship Program, Tekloomy Java Full Stack Development Internship), training programs (Edunet Foundation, CodeMore), and applied Data Science and B.Sc. Computer Science learning.</desc>
+
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.6; }
+        50% { opacity: 1; }
+      }
+      .node-glow { animation: nodePulse 3.2s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .node-glow { animation: none !important; }
+      }
+    </style>
+
+    <linearGradient id="expBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0A1022"/>
+    </linearGradient>
+
+    <linearGradient id="expBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.38"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="444" rx="22" fill="url(#expBg)" stroke="url(#expBorder)" stroke-width="1.5"/>
+
+  <!-- Section Header -->
+  <text x="36" y="48" class="mono" font-size="11.5" font-weight="600" fill="#22D3EE" letter-spacing="1.4">06 / EXPERIENCE &amp; LEARNING</text>
+  <text x="36" y="76" class="sans" font-size="25" font-weight="700" fill="#F8FAFC">Internships, Training Programs &amp; Applied Practice</text>
+  <rect x="900" y="38" width="264" height="32" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <text x="1032" y="58" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8" text-anchor="middle">STRUCTURED LEARNING JOURNEY</text>
+  <line x1="36" y1="96" x2="1164" y2="96" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- ==================== COLUMN 1: INTERNSHIPS ==================== -->
+  <rect x="36" y="116" width="364" height="304" rx="16" fill="#0B1224" stroke="#1E293B" stroke-width="1.2"/>
+  <circle class="node-glow" cx="58" cy="144" r="4.5" fill="#22D3EE"/>
+  <text x="72" y="148" class="mono" font-size="11.5" font-weight="700" fill="#22D3EE" letter-spacing="0.9">INTERNSHIP PROGRAMS</text>
+
+  <!-- Internship Item 1 -->
+  <rect x="54" y="168" width="328" height="108" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="70" y="182" width="136" height="20" rx="6" fill="#0E7490" fill-opacity="0.22"/>
+  <text x="138" y="195.5" class="mono" font-size="9.5" font-weight="600" fill="#67E8F9" text-anchor="middle">INTERNSHIP PROGRAM</text>
+  <text x="70" y="224" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Microsoft Elevate</text>
+  <text x="70" y="244" class="sans" font-size="13.5" font-weight="500" fill="#CBD5E1">Azure Internship Program</text>
+  <text x="70" y="263" class="mono" font-size="11" fill="#64748B">Cloud &amp; Microsoft Azure track</text>
+
+  <!-- Internship Item 2 -->
+  <rect x="54" y="290" width="328" height="112" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="70" y="304" width="136" height="20" rx="6" fill="#0E7490" fill-opacity="0.22"/>
+  <text x="138" y="317.5" class="mono" font-size="9.5" font-weight="600" fill="#67E8F9" text-anchor="middle">INTERNSHIP TRACK</text>
+  <text x="70" y="346" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Tekloomy</text>
+  <text x="70" y="366" class="sans" font-size="13" font-weight="500" fill="#CBD5E1">Java Full Stack Development Internship</text>
+  <text x="70" y="386" class="mono" font-size="11" fill="#64748B">Java &amp; full-stack engineering track</text>
+
+  <!-- ==================== COLUMN 2: TRAINING PROGRAMS ==================== -->
+  <rect x="418" y="116" width="364" height="304" rx="16" fill="#0B1224" stroke="#1E293B" stroke-width="1.2"/>
+  <circle class="node-glow" cx="440" cy="144" r="4.5" fill="#A78BFA"/>
+  <text x="454" y="148" class="mono" font-size="11.5" font-weight="700" fill="#A78BFA" letter-spacing="0.9">TRAINING PROGRAMS</text>
+
+  <!-- Training Item 1 -->
+  <rect x="436" y="168" width="328" height="108" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="452" y="182" width="142" height="20" rx="6" fill="#6D28D9" fill-opacity="0.24"/>
+  <text x="523" y="195.5" class="mono" font-size="9.5" font-weight="600" fill="#DDD6FE" text-anchor="middle">TRAINING INITIATIVE</text>
+  <text x="452" y="224" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Edunet Foundation</text>
+  <text x="452" y="244" class="sans" font-size="13.5" font-weight="500" fill="#CBD5E1">Technical Skill-Building Program</text>
+  <text x="452" y="263" class="mono" font-size="11" fill="#64748B">Mentored learning &amp; technical workshops</text>
+
+  <!-- Training Item 2 -->
+  <rect x="436" y="290" width="328" height="112" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="452" y="304" width="136" height="20" rx="6" fill="#6D28D9" fill-opacity="0.24"/>
+  <text x="520" y="317.5" class="mono" font-size="9.5" font-weight="600" fill="#DDD6FE" text-anchor="middle">LEARNING PROGRAM</text>
+  <text x="452" y="346" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">CodeMore</text>
+  <text x="452" y="366" class="sans" font-size="13.5" font-weight="500" fill="#CBD5E1">Software Development Training</text>
+  <text x="452" y="386" class="mono" font-size="11" fill="#64748B">Coding practice &amp; problem solving</text>
+
+  <!-- ==================== COLUMN 3: PROJECTS & EDUCATION ==================== -->
+  <rect x="800" y="116" width="364" height="304" rx="16" fill="#0B1224" stroke="#1E293B" stroke-width="1.2"/>
+  <circle class="node-glow" cx="822" cy="144" r="4.5" fill="#34D399"/>
+  <text x="836" y="148" class="mono" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="0.9">PROJECTS &amp; ACADEMICS</text>
+
+  <!-- Project Work Item -->
+  <rect x="818" y="168" width="328" height="108" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="834" y="182" width="144" height="20" rx="6" fill="#047857" fill-opacity="0.24"/>
+  <text x="906" y="195.5" class="mono" font-size="9.5" font-weight="600" fill="#6EE7B7" text-anchor="middle">APPLIED PROJECT WORK</text>
+  <text x="834" y="224" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Data Science &amp; ML Work</text>
+  <text x="834" y="244" class="sans" font-size="13.5" font-weight="500" fill="#CBD5E1">End-to-End Analytics &amp; ML Builds</text>
+  <text x="834" y="263" class="mono" font-size="11" fill="#64748B">Python · Pandas · Scikit-learn · Streamlit</text>
+
+  <!-- Education Item -->
+  <rect x="818" y="290" width="328" height="112" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+  <rect x="834" y="304" width="144" height="20" rx="6" fill="#047857" fill-opacity="0.24"/>
+  <text x="906" y="317.5" class="mono" font-size="9.5" font-weight="600" fill="#6EE7B7" text-anchor="middle">ACADEMIC FOUNDATION</text>
+  <text x="834" y="346" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">B.Sc. Computer Science</text>
+  <text x="834" y="366" class="sans" font-size="13.5" font-weight="500" fill="#CBD5E1">Savitribai Phule Pune University</text>
+  <text x="834" y="386" class="mono" font-size="11" fill="#64748B">SPPU · Cohort 2023 – 2026</text>
+</svg>
